@@ -1,7 +1,0 @@
-[0;33m--- esp-idf-monitor 1.9.0 on /dev/cu.usbmodem1101 921600[0m
-[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
-[0;33m--- Connection to /dev/cu.usbmodem1101 failed. Available ports:
---- /dev/cu.GalaxyBuds2E245
---- /dev/cu.usbserial-0001
---- /dev/cu.usbmodem101[0m
-[0m
