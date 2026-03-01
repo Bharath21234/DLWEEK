@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_send/build/CMakeFiles/bootloader
+/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_send/build/CMakeFiles/bootloader.rule
+/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_send/build/CMakeFiles/bootloader-complete.rule
+/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_send/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_send/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_send/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_send/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_send/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_send/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_send/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

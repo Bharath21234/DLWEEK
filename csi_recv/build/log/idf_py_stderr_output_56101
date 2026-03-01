@@ -1,0 +1,34 @@
+CMake Deprecation Warning at CMakeLists.txt:4 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+CMake Warning at /Users/bharathsreekumarmenon/esp/esp-idf/tools/cmake/git_submodules.cmake:52 (message):
+  Git submodule components/openthread/openthread is out of date.  Run the
+  following command to fix: git submodule update --init --recursive
+Call Stack (most recent call first):
+  /Users/bharathsreekumarmenon/esp/esp-idf/tools/cmake/build.cmake:80 (git_submodule_check)
+  /Users/bharathsreekumarmenon/esp/esp-idf/tools/cmake/build.cmake:242 (__build_get_idf_git_revision)
+  /Users/bharathsreekumarmenon/esp/esp-idf/tools/cmake/idf.cmake:52 (__build_init)
+  /Users/bharathsreekumarmenon/esp/esp-idf/tools/cmake/project.cmake:29 (include)
+  CMakeLists.txt:7 (include)
+
+
+EXTRA_COMPONENT_DIRS: 
+info: INFO: Symbol IDF_TARGET_LINUX defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/bharathsreekumarmenon/esp/esp-idf/Kconfig:162
+    /Users/bharathsreekumarmenon/esp/esp-idf/Kconfig:78
+CMake Deprecation Warning at /Users/bharathsreekumarmenon/esp/esp-idf/components/mbedtls/mbedtls/CMakeLists.txt:21 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+Project commit: a13d6bf

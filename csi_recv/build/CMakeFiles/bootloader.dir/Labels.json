@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_recv/build/CMakeFiles/bootloader"
+		},
+		{
+			"file" : "/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_recv/build/CMakeFiles/bootloader.rule"
+		},
+		{
+			"file" : "/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_recv/build/CMakeFiles/bootloader-complete.rule"
+		},
+		{
+			"file" : "/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_recv/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule"
+		},
+		{
+			"file" : "/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_recv/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule"
+		},
+		{
+			"file" : "/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_recv/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule"
+		},
+		{
+			"file" : "/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_recv/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule"
+		},
+		{
+			"file" : "/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_recv/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule"
+		},
+		{
+			"file" : "/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_recv/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule"
+		},
+		{
+			"file" : "/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_recv/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"bootloader"
+		],
+		"name" : "bootloader"
+	}
+}

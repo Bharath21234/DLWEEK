@@ -1,0 +1,26 @@
+[1/9] Performing build step for 'bootloader'
+[1/1] cd /Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_send/build/bootloader/esp-idf/esptool_py && /Users/bharathsreekumarmenon/.espressif/python_env/idf5.3_py3.11_env/bin/python /Users/bharathsreekumarmenon/esp/esp-idf/components/partition_table/check_sizes.py --offset 0xa000 bootloader 0x1000 /Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_send/build/bootloader/bootloader.bin
+Bootloader binary size 0x6880 bytes. 0x2780 bytes (27%) free.
+[2/9] No install step for 'bootloader'
+[3/9] Completed 'bootloader'
+[4/9] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/app_main.c.obj
+/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_send/main/app_main.c:115:13: warning: 'wifi_esp_now_init' defined but not used [-Wunused-function]
+  115 | static void wifi_esp_now_init(esp_now_peer_info_t peer)
+      |             ^~~~~~~~~~~~~~~~~
+/Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_send/main/app_main.c:50:13: warning: 'wifi_init' defined but not used [-Wunused-function]
+   50 | static void wifi_init()
+      |             ^~~~~~~~~
+[5/9] Linking C static library esp-idf/main/libmain.a
+[6/9] Generating ld/sections.ld
+info: INFO: Symbol IDF_TARGET_LINUX defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/bharathsreekumarmenon/esp/esp-idf/Kconfig:78
+    /Users/bharathsreekumarmenon/esp/esp-idf/Kconfig:162
+[7/9] Linking CXX executable csi_send.elf
+[8/9] Generating binary image from built executable
+esptool.py v4.11.0
+Creating esp32 image...
+Merged 2 ELF sections
+Successfully created esp32 image.
+Generated /Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_send/build/csi_send.bin
+[9/9] cd /Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_send/build/esp-idf/esptool_py && /Users/bharathsreekumarmenon/.espressif/python_env/idf5.3_py3.11_env/bin/python /Users/bharathsreekumarmenon/esp/esp-idf/components/partition_table/check_sizes.py --offset 0xa000 partition --type app /Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_send/build/partition_table/partition-table.bin /Users/bharathsreekumarmenon/esp/esp-csi/examples/get-started/csi_send/build/csi_send.bin
+csi_send.bin binary size 0xb5f60 bytes. Smallest app partition is 0x100000 bytes. 0x4a0a0 bytes (29%) free.
